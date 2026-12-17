@@ -3,3 +3,4 @@ __pycache__/
 *.png
 !assets/logo-v2.png
 *.log
+graphify-out/
