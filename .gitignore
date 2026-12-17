@@ -1,0 +1,5 @@
+__pycache__/
+*.mp4
+*.png
+!assets/logo-v2.png
+*.log

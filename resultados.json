@@ -1,0 +1,30 @@
+{
+  "principal_1_mas_2": {
+    "m1": 1.0,
+    "m2": 2.0,
+    "separacion_pc": 1.0,
+    "periodo_kepler_anios": 54085233.41496593,
+    "periodo_medido_anios": 54085235.19429986,
+    "diferencia_relativa": 3.289870121362053e-08,
+    "excentricidad_max": 4.9348024777629126e-08,
+    "deriva_energia_relativa": 3.383609195255422e-14,
+    "velocidades_ms": [
+      75.72799860302486,
+      37.86399930151243
+    ]
+  },
+  "contraste_1_mas_1": {
+    "m1": 1.0,
+    "m2": 1.0,
+    "separacion_pc": 1.0,
+    "periodo_kepler_anios": 66240612.24299652,
+    "periodo_medido_anios": 66240614.42222612,
+    "diferencia_relativa": 3.289869354201326e-08,
+    "excentricidad_max": 4.934801556277805e-08,
+    "deriva_energia_relativa": 1.698544854988777e-14,
+    "velocidades_ms": [
+      46.37373895490205,
+      46.37373895490205
+    ]
+  }
+}
